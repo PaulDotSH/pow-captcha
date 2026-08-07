@@ -1,5 +1,6 @@
 [package]
-name = "pow-captcha"
+name = "pow-captcha-rs"
+authors = ["Abrudan Paul - Andrei <paulandreiabrudan@proton.me>"]
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"

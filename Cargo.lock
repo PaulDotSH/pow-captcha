@@ -1040,7 +1040,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "pow-captcha"
+name = "pow-captcha-rs"
 version = "0.1.0"
 dependencies = [
  "async-trait",
