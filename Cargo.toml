@@ -19,29 +19,29 @@ crate-type = ["rlib", "cdylib"]
 [dependencies]
 bcrypt = "0.19.3"
 base64 = { version = "0.23.1", features = ["std"] }
-getrandom = "0.4.3"
-serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.151"
-thiserror = "2.0.19"
+getrandom = "0.4.4"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+thiserror = "2.0.21"
 subtle = "2.6.1"
-async-trait = "0.1.91"
+async-trait = "0.1.92"
 
 ed25519-dalek = { version = "3.0.0", optional = true }
 
-wasm-bindgen = { version = "0.2.126", optional = true }
+wasm-bindgen = { version = "0.2.130", optional = true }
 
-redis = { version = "1.5.0", optional = true }
+redis = { version = "1.8.5", optional = true }
 skytable = { version = "0.8.12", optional = true }
-diesel = { version = "2.3.12", optional = true, default-features = false }
-diesel-async = { version = "0.9.2", optional = true, default-features = false }
-tokio = { version = "1.53.1", optional = true }
+diesel = { version = "2.4.1", optional = true, default-features = false }
+diesel-async = { version = "0.10.1", optional = true, default-features = false }
+tokio = { version = "1.54.2", optional = true }
 r2d2 = { version = "0.8.10", optional = true }
 bb8 = { version = "0.9.1", optional = true }
-libsqlite3-sys = { version = "0.38.1", optional = true, features = ["bundled"] }
-pq-sys = { version = "0.7.5", optional = true, features = ["bundled_without_openssl"] }
+libsqlite3-sys = { version = "0.40.0", optional = true, features = ["bundled"] }
+pq-sys = { version = "0.7.10", optional = true, features = ["bundled_without_openssl"] }
 
 [dev-dependencies]
-tokio = { version = "1.53.1", features = ["rt-multi-thread", "time", "macros"] }
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "time", "macros"] }
 
 [features]
 default = []
